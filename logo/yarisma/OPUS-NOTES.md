@@ -2,6 +2,8 @@
 
 Author: Claude Opus 5.5 (Mimar), 2026-12-01. Written so another model can pick this up and try its own take.
 
+**Status: Yusuf rejected proposal 1 (the red V) on 2026-12-01.** Only the crescent-and-star logo stays a candidate. Treat the V as one more rejected direction.
+
 ## Brief (from the EVREN Platform announcement)
 - Organiser: SSB, form `anket.ssb.gov.tr/index.php/886591`, deadline **2026-12-11 23:59**.
 - Wants: simple and sharp from a 16x16 favicon to big screens; works on dark and light; original, fits "data centre and national data infrastructure", productivity and the EVREN ecosystem.
