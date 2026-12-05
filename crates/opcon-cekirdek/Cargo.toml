@@ -1,21 +1,27 @@
-[package]
-name = "opcon-cekirdek"
-version.workspace = true
-edition.workspace = true
-authors.workspace = true
-license.workspace = true
+[workspace]
+resolver = "2"
+members = [
+  "crates/opcon-cekirdek",
+]
 
-[dependencies]
-serde = { workspace = true }
-serde_json = { workspace = true }
-thiserror = { workspace = true }
+[workspace.package]
+version = "1.0.0"
+edition = "2021"
+authors = ["Yusuf Gunay"]
+license = "GPL-3.0-or-later"
 
-[target.'cfg(windows)'.dependencies]
-windows-sys = { version = "0.59", features = [
-  "Win32_Foundation",
-  "Win32_Security_Cryptography",
-  "Win32_System_Memory",
-] }
+[workspace.dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "2.0"
+tempfile = "3.14"
 
-[dev-dependencies]
-tempfile = { workspace = true }
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+strip = "symbols"
+
+[profile.dev.package."*"]
+opt-level = 2
+debug = false
